@@ -1,1 +1,8 @@
-
+#include <iostream>
+int main (){
+  
+double godziny;
+  
+  std::cout << "Podaj liczbę godzin: ";
+    std::cin>> godziny
+  }
